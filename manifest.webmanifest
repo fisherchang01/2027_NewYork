@@ -1,0 +1,16 @@
+{
+  "name": "美东行程 2027",
+  "short_name": "美东行程",
+  "description": "华盛顿DC、费城、纽约行程、住宿、提醒、文件与费用查看。",
+  "lang": "zh-Hans",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5f5f0",
+  "theme_color": "#1c3f6e",
+  "icons": [
+    { "src": "images/app-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "images/app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
