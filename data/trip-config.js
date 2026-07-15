@@ -4,9 +4,9 @@ const TRIP_CONFIG = window.TRIP_CONFIG = {
   siteTitle: '美东行程 2027',
   countries: ['美国'],
   dateRange: {
-    start: '2027-02-05',
-    end: '2027-02-10',
-    display: 'February 5 – 10, 2027'
+    start: '2027-02-04',
+    end: '2027-02-11',
+    display: 'February 4 – 11, 2027'
   },
   timezone: 'America/New_York',
   primaryCurrency: 'USD',
@@ -17,7 +17,7 @@ const TRIP_CONFIG = window.TRIP_CONFIG = {
     background: '#f5f5f0',
     header: '#faf3ea'
   },
-  coverImage: 'images/banners/day1-card.jpg',
-  bannerTitleHtml: '🗽 美东经典之旅（华盛顿DC · 费城 · 纽约）',
-  badges: ['🏛️ DC 1天', '🔔 费城半日', '🗽 纽约 2天']
+  coverImage: 'images/banners/day2-card.jpg',
+  bannerTitleHtml: '🗽 美东经典之旅（温哥华 · 纽约 · 费城 · 华盛顿DC）',
+  badges: ['🍁 温哥华中转', '🗽 纽约 3天', '🔔 费城途经', '🏛️ 华盛顿DC']
 };

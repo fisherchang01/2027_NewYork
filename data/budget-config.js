@@ -2,7 +2,7 @@
 // TODO：people 請換成實際同行者姓名（目前為5位佔位）
 const BUDGET_CONFIG = window.BUDGET_CONFIG = {
   people: ['旅伴1', '旅伴2', '旅伴3', '旅伴4', '旅伴5'],
-  defaultDate: '2027-02-06',
+  defaultDate: '2027-02-04',
   baseCurrency: 'USD',
   baseCurrencySymbol: '$',
   storageKey: 'trip_expenses_eastcoast',

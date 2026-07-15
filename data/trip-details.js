@@ -9,61 +9,25 @@
 // ===== TRIP DATA =====
 const TRIP = {
   day0: {
-    num:'0', dateLabel:'2月5日（周五）', title:'去程', transit:true,
+    num:'0', dateLabel:'2月4日（周四）', title:'去程 + 温哥华休息', transit:true,
     flights:[
-      // TODO(航班)：请补上实际航班号、时间
-      { airline:'', flightNo:'', from:'台北 TPE', to:'西雅图 SEA', dep:'', arr:'', duration:'', date:'2月5日' },
-      { airline:'', flightNo:'', from:'西雅图 SEA', to:'温哥华 YVR', dep:'', arr:'', duration:'', date:'2月5日' },
-      { airline:'', flightNo:'', from:'温哥华 YVR', to:'华盛顿特区 DCA', dep:'', arr:'', duration:'', date:'2月5日' }
+      { airline:'达美航空 Delta', flightNo:'DELTA 68', cabin:'Delta Premium Select Classic (P)', from:'台北 TPE', to:'西雅图 SEA', dep:'10:55', arr:'06:00', duration:'', date:'2月4日' },
+      { airline:'达美航空 Delta', flightNo:'DELTA 4081', cabin:'Delta Comfort Classic (W)', from:'西雅图 SEA', to:'温哥华 YVR', dep:'07:20', arr:'09:37', duration:'', date:'2月4日' }
     ],
-    note:'TPE 出发，经西雅图（SEA）、温哥华（YVR）转机，飞抵华盛顿特区（DCA），展开美东行程。'
+    hotel:{ name:'', note:'温哥华（住一晚）', map:'' },
+    note:'台北出发经西雅图转机飞抵温哥华，当天不安排景点，主要用于调时差休息，晚餐自理。'
   },
   day1: {
-    num:'1', dateLabel:'2月6日（周六）', title:'华盛顿特区',
-    routeMapImg:'',
-    hotel:{ name:'', note:'华盛顿特区', map:'' },
-    spots: [
-      { icon:'🏛️', name:'国家广场纪念碑群', tags:['纪念碑','开车游览'],
-        desc:'开车游览林肯纪念堂、华盛顿纪念碑、二战纪念碑、韩战／越战纪念碑等国家广场周边地标，长辈同行以车代步为主。',
-        tips:'年长同行者不便久走，建议以车绕行、下车拍照为主，减少步行距离。',
-        parking:'', toilet:'', map:'National Mall Washington DC',
-        nextStop:{ type:'drive', text:'🚗 前往白宫', detail:'' } },
-      { icon:'🏛️', name:'白宫导览', tags:['预约参观','政府建筑'],
-        desc:'白宫内部导览行程（需事先透过管道预约申请）。',
-        tips:'白宫导览需提前数周至数月申请，请务必确认预约状态与集合时间。',
-        booking:'', map:'The White House',
-        nextStop:{ type:'drive', text:'🚗 前往国立自然历史博物馆', detail:'' } },
-      { icon:'🦕', name:'国立自然历史博物馆', tags:['博物馆','免费','室内','适合长辈'],
-        desc:'史密森尼学会旗下的国立自然历史博物馆，展品丰富、室内平坦好走，适合年长同行者。',
-        tips:'免费入场，室内动线平缓，可作为长辈休息、避寒的行程安排。',
-        map:'Smithsonian National Museum of Natural History' }
-    ]
+    num:'1', dateLabel:'2月5日（周五）', title:'温哥华飞纽约 + 修整', transit:true,
+    flights:[
+      // TODO(航班)：截图未显示航空公司名称，请补上
+      { airline:'', flightNo:'', cabin:'Economy Basic', from:'温哥华 YVR（Terminal M）', to:'纽约纽华克 EWR（Terminal A）', dep:'09:45', arr:'16:49', duration:'', date:'2月5日' }
+    ],
+    hotel:{ name:'', note:'纽约（住宿，共3晚）', map:'' },
+    note:'温哥华飞抵纽约纽华克机场，下午入住后简单修整，不安排远行景点，晚餐自理。'
   },
   day2: {
-    num:'2', dateLabel:'2月7日（周日）', title:'费城半日 + 前往纽约',
-    routeMapImg:'',
-    hotel:{ name:'', note:'纽约（曼哈顿民宿）', map:'' },
-    driveSummary: { total:'', time:'' },
-    spots: [
-      { icon:'🔔', name:'独立宫', tags:['世界遗产','历史建筑'],
-        desc:'美国独立宣言与宪法签署地，费城历史城区核心景点。',
-        map:'Independence Hall Philadelphia',
-        nextStop:{ type:'walk', text:'步行前往自由钟', detail:'' } },
-      { icon:'🔔', name:'自由钟', tags:['地标'],
-        desc:'美国独立精神象征，与独立宫步行可达。',
-        map:'Liberty Bell Center' },
-      { icon:'🏃', name:'洛基阶梯（费城艺术博物馆）', tags:['电影场景','地标'],
-        desc:'电影《洛基》经典取景地，可在阶梯前拍照留念。',
-        tips:'阶梯数量不少，长辈可在阶梯下方拍照，不必勉强爬完全程。',
-        map:'Rocky Steps Philadelphia Museum of Art' },
-      { icon:'🥪', name:'瑞丁车站市场', tags:['市集','用餐','室内'],
-        desc:'费城知名室内市集，可购买熟食与点心作为午餐或路上零食。',
-        map:'Reading Terminal Market' }
-    ],
-    note:'午后驱车前往纽约方向，于新泽西还车后，转搭PATH地铁进入曼哈顿，抵达民宿自理晚餐。'
-  },
-  day3: {
-    num:'3', dateLabel:'2月8日（周一）', title:'纽约下城',
+    num:'2', dateLabel:'2月6日（周六）', title:'纽约第一日',
     routeMapImg:'',
     spots: [
       { icon:'🗽', name:'自由女神像', tags:['地标','渡轮'],
@@ -82,8 +46,8 @@ const TRIP = {
         map:'Brooklyn Heights Promenade' }
     ]
   },
-  day4: {
-    num:'4', dateLabel:'2月9日（周二）', title:'纽约中城',
+  day3: {
+    num:'3', dateLabel:'2月7日（周日）', title:'纽约第二日',
     routeMapImg:'',
     spots: [
       { icon:'🚉', name:'中央车站', tags:['地标','室内'],
@@ -107,12 +71,61 @@ const TRIP = {
         booking:'', map:'Broadway Theatre District' }
     ]
   },
-  day5: {
-    num:'5', dateLabel:'2月10日（周三）', title:'回程', transit:true,
-    flights:[
-      // TODO(航班)：请补上实际回程航班号、时间
-      { airline:'', flightNo:'', from:'纽约', to:'', dep:'', arr:'', duration:'', date:'2月10日' }
+  day4: {
+    num:'4', dateLabel:'2月8日（周一）', title:'纽约自驾前往华盛顿，途经费城',
+    routeMapImg:'',
+    driveSummary: { total:'', time:'' },
+    hotel:{ name:'', note:'华盛顿特区（住2晚）', map:'' },
+    spots: [
+      { icon:'🚗', name:'提车', tags:['租车'],
+        desc:'于纽约／纽华克机场附近提车，展开南下自驾行程。',
+        tips:'请提前确认还车地点是否可安排在华盛顿特区或杜勒斯机场。',
+        booking:'', map:'',
+        nextStop:{ type:'drive', text:'🚗 前往费城', detail:'' } },
+      { icon:'🔔', name:'独立宫', tags:['世界遗产','历史建筑'],
+        desc:'美国独立宣言与宪法签署地，费城历史城区核心景点。',
+        map:'Independence Hall Philadelphia',
+        nextStop:{ type:'walk', text:'步行前往自由钟', detail:'' } },
+      { icon:'🔔', name:'自由钟', tags:['地标'],
+        desc:'美国独立精神象征，与独立宫步行可达。',
+        map:'Liberty Bell Center' },
+      { icon:'🏃', name:'洛基阶梯（费城艺术博物馆）', tags:['电影场景','地标'],
+        desc:'电影《洛基》经典取景地，可在阶梯前拍照留念。',
+        tips:'阶梯数量不少，长辈可在阶梯下方拍照，不必勉强爬完全程。',
+        map:'Rocky Steps Philadelphia Museum of Art' },
+      { icon:'🥪', name:'瑞丁车站市场', tags:['市集','用餐','室内'],
+        desc:'费城知名室内市集，可购买熟食与点心作为午餐。',
+        map:'Reading Terminal Market',
+        nextStop:{ type:'drive', text:'🚗 前往华盛顿特区', detail:'' } }
     ],
-    note:'结束美东行程，搭机返程。'
+    note:'上午于纽约提车南下，午间在费城游览（独立宫、自由钟、洛基阶梯、瑞丁车站市场），午后继续驱车前往华盛顿特区，入住后晚餐自理。'
+  },
+  day5: {
+    num:'5', dateLabel:'2月9日（周二）', title:'华盛顿特区',
+    routeMapImg:'',
+    spots: [
+      { icon:'🏛️', name:'国家广场纪念碑群', tags:['纪念碑','开车游览'],
+        desc:'开车游览林肯纪念堂、华盛顿纪念碑、二战纪念碑、韩战／越战纪念碑等国家广场周边地标，长辈同行以车代步为主。',
+        tips:'年长同行者不便久走，建议以车绕行、下车拍照为主，减少步行距离。',
+        map:'National Mall Washington DC',
+        nextStop:{ type:'drive', text:'🚗 前往白宫', detail:'' } },
+      { icon:'🏛️', name:'白宫导览', tags:['预约参观','政府建筑'],
+        desc:'白宫内部导览行程（需事先透过管道预约申请）。',
+        tips:'白宫导览需提前数周至数月申请，请务必确认预约状态与集合时间。',
+        booking:'', map:'The White House',
+        nextStop:{ type:'drive', text:'🚗 前往国立自然历史博物馆', detail:'' } },
+      { icon:'🦕', name:'国立自然历史博物馆', tags:['博物馆','免费','室内','适合长辈'],
+        desc:'史密森尼学会旗下的国立自然历史博物馆，展品丰富、室内平坦好走，适合年长同行者。',
+        tips:'免费入场，室内动线平缓，可作为长辈休息、避寒的行程安排。',
+        map:'Smithsonian National Museum of Natural History' }
+    ]
+  },
+  day6: {
+    num:'6', dateLabel:'2月10日（周三）→ 2月11日（周四）', title:'回程', transit:true,
+    flights:[
+      { airline:'达美航空 Delta', flightNo:'DELTA 1015', cabin:'Delta Comfort Refundable (W)', from:'华盛顿杜勒斯 Washington-Dulles', to:'西雅图 SEA', dep:'07:05', arr:'10:05', duration:'', date:'2月10日' },
+      { airline:'达美航空 Delta', flightNo:'DELTA 69', cabin:'Delta Premium Select Refundable (G)', from:'西雅图 SEA', to:'台北 TPE', dep:'15:20', arr:'20:30', duration:'', date:'2月10日→2月11日', note:'当地2月11日抵达台北' }
+    ],
+    note:'华盛顿杜勒斯出发，经西雅图转机，2月11日晚间抵达台北，结束美东行程。'
   }
 };

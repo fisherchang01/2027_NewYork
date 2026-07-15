@@ -16,7 +16,10 @@
 
 ## 目前狀態（待完成事項）
 
-- [ ] `data/trip-details.js`：去程／回程實際航班號與時間（目前為佔位）
+- [x] 去程／回程機票已確認（達美航空，2/4 台北→西雅圖→溫哥華，2/5 溫哥華→紐約，2/10 華盛頓杜勒斯→西雅圖→台北，2/11抵台）
+- [ ] `data/trip-details.js`：2/5 溫哥華→紐約航班的**航空公司名稱**（截圖未顯示，需補上）
+- [ ] `data/trip-details.js`：溫哥華、紐約、華盛頓的飯店/民宿名稱
+- [ ] `data/trip-details.js`：Day4 租車提車／還車的確切地點
 - [ ] `data/budget-config.js`：`people` 換成實際5位同行者姓名
 - [ ] `data/firebase-settings.js`：新建獨立 Firebase 專案後填入 config，並將 `enabled` 改為 `true`
 - [ ] `data/docs-content.js`：機票、住宿等 PDF 文件清單
